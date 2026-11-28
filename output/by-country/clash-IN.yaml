@@ -13,10 +13,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - xiaohe
-  server: in.smrtai.top
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
@@ -26,24 +24,18 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 147.93.171.8
-  port: 8443
+  server: kuruish.org
+  port: 443
   udp: true
   type: vless
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  servername: 147-93-171-8.sslip.io
+  servername: kuruish.org
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vpn-live
-    headers:
-      Host: 147-93-171-8.sslip.io
 - name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: 13.140.253.35
+  server: 13.140.74.242
   port: 443
   udp: true
   type: vless
