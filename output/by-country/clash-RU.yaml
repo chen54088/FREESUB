@@ -10,15 +10,20 @@ proxies:
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: false
+  sni: srv-17e124
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+  server: 178.18.158.244
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  type: vless
+  uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
+  tls: true
+  reality-opts:
+    public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
+    short-id: 9678f70a3852
+  servername: aparat.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

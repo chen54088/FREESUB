@@ -11,17 +11,29 @@
       "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
+        "server_name": "srv-17e124",
+        "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "server": "178.18.158.244",
+      "server_port": 443,
+      "uuid": "7a87ea64-2889-4a45-a94c-10633df85b5c",
+      "tls": {
+        "enabled": true,
+        "server_name": "aparat.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo",
+          "short_id": "9678f70a3852"
+        }
+      }
     },
     {
       "type": "selector",
