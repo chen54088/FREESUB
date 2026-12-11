@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "type": "hysteria2",
+      "tag": "🇭🇺 匈牙利 (Hungary) 01 - xiaohe",
+      "server": "bud1.xnodestream.com",
+      "server_port": 443,
+      "password": "e9f17148-463c-4db7-a5e5-335b370a4013",
       "tls": {
         "enabled": true,
-        "server_name": "r.KR3.cat.bilibili.com",
-        "insecure": true
+        "server_name": "bud1.xnodestream.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
