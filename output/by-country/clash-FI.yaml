@@ -12,29 +12,23 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 95.216.27.15
-  port: 2054
+  server: 65.109.182.74
+  port: 8585
   udp: true
   type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 85.192.48.101
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 178.17.53.51
@@ -48,32 +42,6 @@ proxies:
     public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
   servername: www.nokia.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
-  server: 177.202.79.39
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
-    short-id: da4d87fa
-  servername: hshdb.pashalloh.org
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +51,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -94,7 +60,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 06 - xiaohe
 rules:
 - MATCH,PROXIES
