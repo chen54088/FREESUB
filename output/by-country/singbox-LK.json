@@ -48,33 +48,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe",
-      "server": "95.134.118.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe",
       "server": "95.134.118.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe",
-      "server": "158.173.246.98",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -92,9 +66,7 @@
         "🇱🇰 斯里兰卡 (Sri Lanka) 01 - xiaohe",
         "🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe",
         "🇱🇰 斯里兰卡 (Sri Lanka) 03 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe"
       ]
     },
     {
@@ -104,9 +76,7 @@
         "🇱🇰 斯里兰卡 (Sri Lanka) 01 - xiaohe",
         "🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe",
         "🇱🇰 斯里兰卡 (Sri Lanka) 03 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
