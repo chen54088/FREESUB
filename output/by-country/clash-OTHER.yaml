@@ -5,21 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.17.215.148
-  port: 443
+  server: 104.26.0.1
+  port: 2052
   udp: true
-  type: vmess
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-  skip-cert-verify: false
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   network: ws
   ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /rain1226
     headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select

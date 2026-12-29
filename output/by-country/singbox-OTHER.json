@@ -4,22 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.17.215.148",
-      "server_port": 443,
-      "uuid": "e6b39bae-ee37-4565-b8af-8bb35189013b",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "raising-brunette-pointing-orbit.trycloudflare.com",
-        "insecure": false
-      },
+      "server": "104.26.0.1",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
         "type": "ws",
-        "path": "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess",
+        "path": "/rain1226",
         "headers": {
-          "Host": "raising-brunette-pointing-orbit.trycloudflare.com"
+          "Host": "eu02.123450908.xyz"
         }
       }
     },
